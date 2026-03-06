@@ -1,0 +1,43 @@
+{
+    "23643": {
+      "9750": {
+        "examples": {
+          "I'm just happy that it's happening now, better late than never and I'm glad supporting lgbt has become \"mainstream\" in recent times.": 0,
+          "Celebrating my first \ud83c\udf08 Pride month. Out as gay here on Twitter, and to a few in real life people around the US. The hiatus I took the last little while-Restful, insightful, uplifting, & refreshing. I love God, & I'm gay, it's not a sin.   #Queer #PrideMonth": 0,
+          "i love being gay wjth my friends": 0,
+          "I relate with almost every single thing you said (minus the fact that I'm not feminine). But I wouldn't change my sexuality even if it was possible, I like guys, I like the fact that I like guys and, even if it's difficult and knowing that I'll probably be alone for the rest of my life, it took me a long time to realize it about me and I'm happy knowing who I'm.": 0,
+          "I love that you enjoy being trans.": 0,
+          "Never been accepted by my family but I've been accepted by the community & my friends so that's all that really matters\ud83d\udc9b\ud83c\udff3\ufe0f\u200d\ud83c\udf08 #HappyPride #LGBTQ #HappyPrideMonth URL": 0
+        },
+        "filters": {
+          "andAll": [
+            {
+              "equals": {
+                "key": "annotator_gender",
+                "value": "female"
+              }
+            },
+            {
+              "equals": {
+                "key": "annotator_age",
+                "value": "25\u201334"
+              }
+            },
+            {
+              "equals": {
+                "key": "annotator_race",
+                "value": "white"
+              }
+            },
+            {
+              "equals": {
+                "key": "annotator_educ",
+                "value": "college_grad_ba"
+              }
+            }
+          ]
+        },
+        "rag_seconds": 0.38
+      }
+    }
+}
